@@ -103,7 +103,7 @@ rm temp_filtered.csv
 
 1. Clone this repository:
 ```bash
-git clone <https://github.com/VladAnton22/cs2518-bash-lab1.git>
+git clone https://github.com/VladAnton22/cs2518-bash-lab1.git
 cd cs2518-bash-lab1
 ```
 
