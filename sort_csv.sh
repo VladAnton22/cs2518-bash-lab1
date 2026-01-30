@@ -17,4 +17,6 @@ else
 
     tail -n +2 "$1" |       # Ignore first line
     sort -t, -k2 -n >> "$2"
+
+    echo "Sorting complete. Results saved to $2."
 fi
